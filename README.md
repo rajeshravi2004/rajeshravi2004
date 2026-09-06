@@ -97,23 +97,23 @@ A scope-enforced web/API assessment platform with async scanning, crawling, exte
 
 ## Featured projects
 
-### 🤖 [AI Assistant with Document Analysis](https://github.com/rajeshravi2004/rajesh-chatbot)
+### 🤖 [RajeshOS — AI Knowledge Workspace](https://github.com/rajeshravi2004/rajesh-chatbot)
 
-A document-grounded assistant supporting PDF, DOCX, TXT, CSV, and XLSX ingestion, FAISS vector indexing, semantic retrieval, Gemini-powered Q&A, session history, authentication, and exports.
+A multi-tenant AI workspace for creating document-grounded agents with recoverable file ingestion, hybrid semantic/full-text retrieval, source citations, versioned prompts, and authenticated sessions. Agents can be published as hosted REST APIs and MCP tools.
 
-**Stack:** Python, FastAPI, Google Gemini AI, LangChain, FAISS, Sentence Transformers
+**Stack:** React 19, TypeScript, Python, FastAPI, Google Gemini AI, Supabase, PostgreSQL, pgvector, MCP
 
-### 📄 [Resume Builder](https://github.com/rajeshravi2004/Resume-Builder)
+### 📄 [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
 
-A full-stack resume studio with editable content, multiple templates, live previews, structured import/export, custom HTML support, and PDF/DOCX generation.
+A resume workspace with reusable profiles, tailored resume versions, live previews, flexible templates, ATS analysis, job-description matching, and LinkedIn URL import with editable review. Includes AI-assisted writing, authenticated cloud persistence, and PDF/DOCX/HTML/JSON exports.
 
-**Stack:** React, Node.js, JavaScript, Puppeteer, DOCX
+**Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer, DOCX
 
-### 🎵 [Rajify — Desktop Music Player](https://github.com/rajeshravi2004/RajAudios)
+### 🎵 [Rajify — Music Discovery & Desktop Player](https://github.com/rajeshravi2004/RajAudios)
 
-A Spotify-inspired desktop music player with YouTube-powered discovery, playlists, favorites, queue controls, shuffle/repeat modes, persistent settings, and Windows packaging.
+A web and desktop music experience with YouTube-powered discovery, audio/video playback, playlists, favorites, listening history, and queue controls. Includes Google sign-in, cross-device preference sync, owner administration, and Windows packaging.
 
-**Stack:** React 19, Electron, Vite, YouTube API, Tailwind CSS
+**Stack:** React 19, Electron, Vite, YouTube API, Supabase, Vercel
 
 ### 🛒 [Zoro's Shop — AI-Powered E-Commerce](https://github.com/rajeshravi2004/zoroshop)
 
@@ -137,6 +137,16 @@ My academic and personal projects also included **blockchain/Web3** and **IoT pr
 - **Full-Stack Developer Intern** — Mittai Healthcare Private Limited *(Mar 2025 – Jun 2025)*
 - **AI/ML Internship Scholar** — AIIRF-EDII *(Jun 2024 – Jul 2024)*
 - **UI/UX Internship Scholar** — AIIRF-EDII *(Jun 2023 – Jul 2023)*
+
+## Contribution activity
+
+Watch the snake work through my GitHub contributions. Updated daily.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajeshravi2004/rajeshravi2004/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajeshravi2004/rajeshravi2004/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake eating Rajesh's GitHub contribution graph" src="https://raw.githubusercontent.com/rajeshravi2004/rajeshravi2004/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 ## Let's connect
 

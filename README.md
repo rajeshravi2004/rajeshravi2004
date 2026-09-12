@@ -97,23 +97,35 @@ A scope-enforced web/API assessment platform with async scanning, crawling, exte
 
 ## Featured projects
 
-### 🤖 [RajeshOS — AI Knowledge Workspace](https://github.com/rajeshravi2004/rajesh-chatbot)
+### <img src="https://raw.githubusercontent.com/rajeshravi2004/rajesh-chatbot/main/static/favicon.webp" width="22" height="22" alt="RajeshOS icon" /> [RajeshOS — AI Knowledge Workspace](https://github.com/rajeshravi2004/rajesh-chatbot)
 
 A multi-tenant AI workspace for creating document-grounded agents with recoverable file ingestion, hybrid semantic/full-text retrieval, source citations, versioned prompts, and authenticated sessions. Agents can be published as hosted REST APIs and MCP tools.
 
 **Stack:** React 19, TypeScript, Python, FastAPI, Google Gemini AI, Supabase, PostgreSQL, pgvector, MCP
 
-### 📄 [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
+### <img src="https://raw.githubusercontent.com/rajeshravi2004/Resume-Builder/main/client/public/favicon.svg" width="22" height="22" alt="Resume Studio icon" /> [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
 
 A resume workspace with reusable profiles, tailored resume versions, live previews, flexible templates, ATS analysis, job-description matching, and LinkedIn URL import with editable review. Includes AI-assisted writing, authenticated cloud persistence, and PDF/DOCX/HTML/JSON exports.
 
 **Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer, DOCX
 
-### 🎵 [Rajify — Music Discovery & Desktop Player](https://github.com/rajeshravi2004/RajAudios)
+### <img src="https://raw.githubusercontent.com/rajeshravi2004/stockscope/main/public/favicon.svg" width="22" height="22" alt="Stockscope icon" /> [Stockscope — Equity Research Dashboard](https://github.com/rajeshravi2004/stockscope)
 
-A web and desktop music experience with YouTube-powered discovery, audio/video playback, playlists, favorites, listening history, and queue controls. Includes Google sign-in, cross-device preference sync, owner administration, and Windows packaging.
+A standalone stock-research web app for Indian and US equities with adjusted-history charts, forecast intervals, watchlists, scenario comparison, CSV import/export, walk-forward validation, and live quote monitoring through server-sent events.
 
-**Stack:** React 19, Electron, Vite, YouTube API, Supabase, Vercel
+**Stack:** React 19, Node.js, Vite, Server-Sent Events, Playwright, Docker, Vercel
+
+### <img src="https://raw.githubusercontent.com/rajeshravi2004/browser-lab/main/public/icon.svg" width="22" height="22" alt="Browser Lab icon" /> [Browser Lab — Browser APIs and DevTools Learning App](https://github.com/rajeshravi2004/browser-lab)
+
+A complete browser-learning workspace with 57 runnable experiments, editable JavaScript, animated models, DevTools walkthroughs, learning paths, bookmarks, progress tracking, and real teaching endpoints for CORS, streaming, SSE, and WebSockets.
+
+**Stack:** React 19, Vite, Node.js, Web APIs, WebSocket, Service Workers, Playwright, Vercel
+
+### <img src="https://raw.githubusercontent.com/rajeshravi2004/RajAudios/main/public/fav.jpg" width="22" height="22" alt="Rajify icon" /> [Rajify — Music Discovery for Web, Desktop, and Android](https://github.com/rajeshravi2004/RajAudios)
+
+A music discovery experience across React web, Electron Windows, and native Flutter Android builds. It includes YouTube-powered search/playback, playlists, favorites, listening history, queue controls, Google sign-in, cross-device preference sync, owner administration, Windows packaging, and downloadable APK releases.
+
+**Stack:** React 19, Electron, Flutter, Dart, Vite, YouTube API, Supabase, Vercel
 
 ### 🛒 [Zoro's Shop — AI-Powered E-Commerce](https://github.com/rajeshravi2004/zoroshop)
 

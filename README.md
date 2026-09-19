@@ -123,7 +123,7 @@ A complete browser-learning workspace with 57 runnable experiments, editable Jav
 
 ### 🎵 [Rajify — Music Discovery for Web, Desktop, and Android](https://github.com/rajeshravi2004/RajAudios)
 
-A music discovery experience across React web, Electron Windows, and native Flutter Android builds. It includes YouTube-powered search/playback, playlists, favorites, listening history, queue controls, Google sign-in, cross-device preference sync, owner administration, Windows packaging, and downloadable APK releases.
+A music discovery experience across React web, Electron Windows, and native Flutter Android builds. It includes YouTube-powered search/playback, playlists, favorites, listening history, queue controls, Google sign-in, cross-device preference sync, owner administration, and native Windows and Android builds.
 
 **Stack:** React 19, Electron, Flutter, Dart, Vite, YouTube API, Supabase, Vercel
 

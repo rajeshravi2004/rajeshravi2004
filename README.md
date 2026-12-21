@@ -1,43 +1,151 @@
-<a href="https://rajeshportfolio-olive.vercel.app"><img src="assets/header.svg" alt="Hi, I'm Rajesh R. Full-Stack Engineer, AI Engineer, Healthcare Platforms, Cloud and DevSecOps." width="100%" /></a>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/rajesh-ravi-22684130b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ravirajesh988@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://rajeshportfolio-olive.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://huggingface.co/rajehsravi332"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Hugging Face" /></a>
+  <img src="assets/wordart.svg" alt="Hi, I'm Rajesh R. Full-Stack and AI Engineer." width="100%" />
 </p>
 
-<img src="assets/section-about.svg" alt="About me" width="100%" />
-
-<img src="assets/about.svg" alt="About me: Full Stack Developer · Mittai Healthcare, Building CareScribe end to end; RAG, Gemini and small open models, AI that runs on a laptop or in the browser; Docker, Kubernetes and CI/CD on GCP, Releases with health checks and rollbacks; Playwright, Vitest and Pytest, Quality gates, secure APIs, RBAC, OWASP; BE in Information Technology, Annamalai University · 8.73 OGPA; Tamil Nadu, India, Open to full-stack, AI and platform roles" width="100%" />
-
-<img src="assets/section-tools.svg" alt="What I work with" width="100%" />
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,electron,flutter,nodejs,nestjs,express,py,fastapi,django,postgres&perline=14" alt="react,nextjs,ts,js,tailwind,electron,flutter,nodejs,nestjs,express,py,fastapi,django,postgres" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=redis,mongodb,supabase,pytorch,sklearn,gcp,docker,kubernetes,githubactions,vercel,linux,git,selenium,postman&perline=14" alt="redis,mongodb,supabase,pytorch,sklearn,gcp,docker,kubernetes,githubactions,vercel,linux,git,selenium,postman" />
+  <strong>Full-Stack & AI Engineer · Healthcare Platforms · RAG · Cloud & DevSecOps</strong>
 </p>
 
-<img src="assets/section-work.svg" alt="Professional engineering" width="100%" />
+<p align="center">
+  I build useful products from interface to API, AI pipeline, automated testing, and cloud deployment.
+</p>
 
-<p align="center"><a href="https://carescribe.health"><img src="assets/work-carescribe.svg" alt="CareScribe: Clinical notes, OPD/IPD, AI replies, billing; Playwright + Kubernetes." width="33.33%" /></a><a href="https://github.com/rajeshravi2004"><img src="assets/work-clinical-ai.svg" alt="Clinical AI: HIMS + clinical agents with AI kept apart from records; human review." width="33.33%" /></a><a href="https://github.com/rajeshravi2004"><img src="assets/work-security.svg" alt="Security Lab: Scope-enforced web/API scanning, evidence, reports and retesting." width="33.33%" /></a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajesh-ravi-22684130b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn-Connect" /></a>
+  <a href="mailto:ravirajesh988@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email-Contact" /></a>
+  <a href="https://rajeshportfolio-olive.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio-Visit" /></a>
+</p>
 
-<img src="assets/section-projects.svg" alt="Featured projects" width="100%" />
+<h2><img src="assets/icons/h-about.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; About me</h2>
 
-<p align="center"><a href="https://resume-builder-seven-sandy.vercel.app"><img src="assets/project-resume.svg" alt="Resume Studio: Tailored resumes with ATS scoring, job matching, LinkedIn import and PDF / DOCX export." width="50%" /></a><a href="https://rajaudios.vercel.app"><img src="assets/project-rajify.svg" alt="Rajify: Music discovery with playlists, queue, history and preferences synced across devices." width="50%" /></a><a href="https://kavach-seven-lemon.vercel.app"><img src="assets/project-kavach.svg" alt="Kavach: A 2B model that spots scam SMS and WhatsApp in 5 languages; matched a 31B model on 1,000 tests." width="50%" /></a><a href="https://aasaan-five.vercel.app"><img src="assets/project-aasaan.svg" alt="Aasaan: Class 10–12 maths and science in Tamil, Hindi and English, with calculations checked by code." width="50%" /></a><a href="https://pesu-ten.vercel.app"><img src="assets/project-pesu.svg" alt="Pesu: Practise everyday phrases in ten languages while a small speech model listens in your browser." width="50%" /></a><a href="https://megamcast.vercel.app"><img src="assets/project-megamcast.svg" alt="MegamCast: Hour-by-hour rain for India and Sri Lanka, predicted from live satellite images." width="50%" /></a><a href="https://web-studio-ashy-delta.vercel.app"><img src="assets/project-web-studio.svg" alt="Web Studio: 11,599 recolourable UI styles in 74 categories, exported to HTML, Tailwind, React or Vue." width="50%" /></a><a href="https://rajeshportfolio-olive.vercel.app"><img src="assets/project-portfolio.svg" alt="Portfolio: My work, experience and stack, with an assistant you can ask about me and a resume to download." width="50%" /></a></p>
+I am a full-stack and AI engineer from Tamil Nadu, India, with hands-on experience shipping production healthcare software across frontend, backend, AI, testing, security, and cloud delivery.
 
-<p align="center"><sub>
-<b>Code:</b> <a href="https://github.com/rajeshravi2004/Resume-Builder">Resume Studio</a> · <a href="https://github.com/rajeshravi2004/RajAudios">Rajify</a> · <a href="https://github.com/rajeshravi2004/kavach">Kavach</a> · <a href="https://github.com/rajeshravi2004/aasaan">Aasaan</a>
-&nbsp;&nbsp;|&nbsp;&nbsp; <b>Models &amp; data:</b> <a href="https://huggingface.co/rajehsravi332/kavach-qwen3.5-2b-lora">Kavach</a> · <a href="https://huggingface.co/spaces/rajehsravi332/aasaan">Aasaan</a> · <a href="https://huggingface.co/spaces/rajehsravi332/pesu">Pesu</a> · <a href="https://huggingface.co/rajehsravi332/megamcast-rain-unet">MegamCast</a> · <a href="https://www.kaggle.com/datasets/uiux18/kavach-india-scam-sms">Kaggle</a>
-</sub></p>
+- <img src="assets/icons/work.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Junior Full Stack Developer at **Mittai Healthcare Private Limited**
+- <img src="assets/icons/care.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Building **CareScribe** across clinical, administrative, analytics, billing, and AI-assisted workflows
+- <img src="assets/icons/ai.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Working with **RAG, Qdrant, Gemini, embeddings, small open models, and structured AI responses**
+- <img src="assets/icons/cloud.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Contributing to **Docker, Cloud Build, Kubernetes, CI/CD, health checks, and rollback-aware releases**
+- <img src="assets/icons/test.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Building dependable quality gates with **Playwright, Vitest, Pytest, API contracts, and regression suites**
+- <img src="assets/icons/security.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; Interested in secure architecture, API hardening, authorization boundaries, DevSecOps, and OWASP-aligned testing
+- <img src="assets/icons/edu.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; BE in Information Technology from **Annamalai University** — **8.73 OGPA**
 
-<img src="assets/section-journey.svg" alt="Journey" width="100%" />
+<h2><img src="assets/icons/h-tools.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; What I work with</h2>
 
-<img src="assets/journey.svg" alt="UI/UX intern 2023, AI/ML intern 2024, full-stack intern 2025, now Junior Full Stack Developer at Mittai Healthcare." width="100%" />
+**Frontend**
 
-<img src="assets/section-connect.svg" alt="Let’s connect" width="100%" />
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-<p align="center"><a href="https://www.linkedin.com/in/rajesh-ravi-22684130b/"><img src="assets/contact-linkedin.svg" alt="LinkedIn: in/rajesh-ravi" width="25%" /></a><a href="https://rajeshportfolio-olive.vercel.app"><img src="assets/contact-portfolio.svg" alt="Portfolio: rajeshportfolio-olive" width="25%" /></a><a href="mailto:ravirajesh988@gmail.com"><img src="assets/contact-email.svg" alt="Email: ravirajesh988@gmail.com" width="25%" /></a><a href="https://rajeshportfolio-olive.vercel.app/resume/Rajesh-Ravi-resume.pdf"><img src="assets/contact-resume.svg" alt="Resume: Download PDF" width="25%" /></a></p>
+**Backend and data**
 
-<p align="center"><sub>Open to full-stack, AI application, platform and healthcare engineering roles · Tamil Nadu, India</sub></p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**AI, RAG, and automation**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-886FBF?style=flat-square&logo=googlegemini&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG-Vector Retrieval](https://img.shields.io/badge/RAG-Vector_Retrieval-8B5CF6?style=flat-square) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+
+**Cloud, DevOps, and security**
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
+
+I also work with REST APIs, WebSockets, Pub/Sub, Cloud Storage, OpenAPI, JWT/RBAC, MCP, HTTPX, Puppeteer, Stripe, Razorpay, and browser/data-extraction automation.
+
+<h2><img src="assets/icons/h-work.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Professional engineering</h2>
+
+### <img src="assets/icons/care.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; CareScribe — Production healthcare platform
+
+I work across three React and NestJS applications supporting clinical documentation, OPD/IPD workflows, AI-assisted responses, audio and real-time flows, dashboards, billing, authentication, and administration. I also contribute to multi-application Playwright regression architecture and Docker/Kubernetes delivery with health verification and rollback safeguards.
+
+**Stack:** React, TypeScript, NestJS, Python, PostgreSQL, Redis, Qdrant, Gemini, GCP, Docker, Kubernetes, Playwright
+
+### <img src="assets/icons/dna.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; Clinical AI Platform — Private architecture project
+
+A HIMS and clinical-agent platform that separates authoritative clinical workflows from isolated AI workloads, with explicit service and data ownership, least-privileged agent access, auditable proposals, and human review before clinical changes.
+
+**Stack:** NestJS, FastAPI, React, PostgreSQL, Prisma, Qdrant, FHIR, RBAC
+
+### <img src="assets/icons/shield.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; Authorized Security Testing Platform — Private project
+
+A scope-enforced web/API assessment platform with async scanning, crawling, extensible security plugins, evidence and findings, professional reports, retesting, static analysis, and regression labs for explicitly authorized targets.
+
+**Stack:** FastAPI, React, SQLAlchemy, PostgreSQL, HTTPX, Playwright, Docker, OWASP WSTG
+
+<h2><img src="assets/icons/h-projects.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Featured projects</h2>
+
+### <img src="assets/logos/resume.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
+
+A resume workspace with reusable profiles, tailored resume versions, live previews and templates, plus ATS analysis, job-description matching, LinkedIn import and PDF/DOCX/HTML/JSON exports.
+
+**Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer  
+**Links:** [Live](https://resume-builder-seven-sandy.vercel.app) · [Code](https://github.com/rajeshravi2004/Resume-Builder)
+
+### <img src="assets/logos/rajify.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Rajify — Music Discovery for Web, Windows, and Android](https://github.com/rajeshravi2004/RajAudios)
+
+Music discovery across React web, Electron Windows and native Flutter Android, with YouTube-powered playback, playlists, favourites, history, queue controls, Google sign-in and preferences synced across devices.
+
+**Stack:** React 19, Electron, Flutter, Dart, YouTube API, Supabase  
+**Links:** [Live](https://rajaudios.vercel.app) · [Code](https://github.com/rajeshravi2004/RajAudios)
+
+### <img src="assets/logos/kavach.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Kavach — Scam Message Checker](https://github.com/rajeshravi2004/kavach)
+
+Paste an SMS or WhatsApp message and find out whether it looks like a scam, and why. A 2B model fine-tuned on messages from India that matched a 31B model on 1,000 real test messages, in English, Hindi, Tamil, Hinglish and Tanglish.
+
+**Stack:** Python, Qwen3.5-2B, LoRA fine-tuning, scikit-learn, JavaScript  
+**Links:** [Live](https://kavach-seven-lemon.vercel.app) · [Code](https://github.com/rajeshravi2004/kavach) · [Hugging Face](https://huggingface.co/rajehsravi332/kavach-qwen3.5-2b-lora) · [Kaggle](https://www.kaggle.com/datasets/uiux18/kavach-india-scam-sms)
+
+### <img src="assets/logos/aasaan.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Aasaan — Board-Exam Tutor](https://github.com/rajeshravi2004/aasaan)
+
+A Class 10–12 maths and science tutor that explains answers step by step in Tamil, Hindi and English. It runs offline on a laptop, checks calculations with code and answers from the student's own textbooks.
+
+**Stack:** Python, Qwen3.5, llama.cpp, RAG, JavaScript  
+**Links:** [Live](https://aasaan-five.vercel.app) · [Code](https://github.com/rajeshravi2004/aasaan) · [Hugging Face](https://huggingface.co/spaces/rajehsravi332/aasaan)
+
+### <img src="assets/logos/pesu.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Pesu — Spoken-Language Tutor](https://pesu-ten.vercel.app)
+
+Practise everyday phrases in ten languages, with the meaning in your own language. A small speech model listens inside the browser and shows which words it understood.
+
+**Stack:** JavaScript, Whisper, Transformers.js, Piper TTS, Python  
+**Links:** [Live](https://pesu-ten.vercel.app) · [Hugging Face](https://huggingface.co/spaces/rajehsravi332/pesu)
+
+### <img src="assets/logos/megamcast.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [MegamCast — Satellite Rain Forecast](https://megamcast.vercel.app)
+
+Rain for the next 1 to 10 hours over India and Sri Lanka, hour by hour, predicted from the live satellite picture by a small neural network trained on a laptop GPU.
+
+**Stack:** Python, PyTorch, U-Net, LightGBM, FastAPI, JavaScript  
+**Links:** [Live](https://megamcast.vercel.app) · [Hugging Face](https://huggingface.co/rajehsravi332/megamcast-rain-unet)
+
+### <img src="assets/logos/web-studio.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Web Studio — Component and Style Library](https://web-studio-ashy-delta.vercel.app)
+
+Browse, recolour and copy interface components: 74 categories and 11,599 styles that follow your own colours, exported as HTML, CSS, Tailwind, React or Vue, with an MCP server for AI coding agents.
+
+**Stack:** Vanilla JavaScript, HTML5, CSS3, Node.js, MCP  
+**Links:** [Live](https://web-studio-ashy-delta.vercel.app)
+
+### <img src="assets/logos/portfolio.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Developer Portfolio](https://rajeshportfolio-olive.vercel.app)
+
+A responsive portfolio presenting my product engineering, AI, automation, cloud and project work.
+
+**Stack:** Next.js, React, TypeScript, Tailwind CSS, Vercel  
+**Links:** [Live](https://rajeshportfolio-olive.vercel.app)
+
+<h2><img src="assets/icons/h-earlier.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Earlier explorations</h2>
+
+My academic and personal projects also included **blockchain/Web3** and **IoT prototypes**. Their original repositories belonged to a suspended account, but the experience remains part of my engineering foundation.
+
+<h2><img src="assets/icons/h-experience.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Experience</h2>
+
+- **Junior Full Stack Developer** — Mittai Healthcare Private Limited *(Jul 2025 – Present)*
+- **Full-Stack Developer Intern** — Mittai Healthcare Private Limited *(Mar 2025 – Jun 2025)*
+- **AI/ML Internship Scholar** — AIIRF-EDII *(Jun 2024 – Jul 2024)*
+- **UI/UX Internship Scholar** — AIIRF-EDII *(Jun 2023 – Jul 2023)*
+
+<p align="center">
+  <a href="https://rajeshportfolio-olive.vercel.app"><img src="assets/banner.svg" alt="I build things that think. Fine-tuning small models, forecasting rain from satellite images, teaching maths in three languages and shipping full-stack apps." width="100%" /></a>
+</p>
+
+<h2><img src="assets/icons/h-connect.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Let's connect</h2>
+
+I am open to full-stack, AI application, platform, and healthcare engineering opportunities where I can own useful features from design through reliable deployment.
+
+- <img src="assets/icons/linkedin.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; **LinkedIn:** [Rajesh R](https://www.linkedin.com/in/rajesh-ravi-22684130b/)
+- <img src="assets/icons/globe.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; **Portfolio:** [rajeshportfolio-olive.vercel.app](https://rajeshportfolio-olive.vercel.app)
+- <img src="assets/icons/mail.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; **Email:** [ravirajesh988@gmail.com](mailto:ravirajesh988@gmail.com)
+- <img src="assets/icons/pin.svg" width="20" height="20" align="absmiddle" alt="" />&nbsp; **Location:** Tamil Nadu, India

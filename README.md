@@ -186,15 +186,9 @@ My academic and personal projects also included **blockchain/Web3** and **IoT pr
 - **AI/ML Internship Scholar** — AIIRF-EDII *(Jun 2024 – Jul 2024)*
 - **UI/UX Internship Scholar** — AIIRF-EDII *(Jun 2023 – Jul 2023)*
 
-## Contribution activity
-
-Watch the snake work through my GitHub contributions. Updated daily.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajeshravi2004/rajeshravi2004/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajeshravi2004/rajeshravi2004/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake eating Rajesh's GitHub contribution graph" src="https://raw.githubusercontent.com/rajeshravi2004/rajeshravi2004/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+<p align="center">
+  <a href="https://rajeshportfolio-olive.vercel.app"><img src="assets/building.svg" alt="I build things that think. Fine-tuning small models, forecasting rain from satellite images, teaching maths in three languages and shipping full-stack apps." width="100%" /></a>
+</p>
 
 ## Let's connect
 

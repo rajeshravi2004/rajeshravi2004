@@ -53,7 +53,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://resume-builder-seven-sandy.vercel.app"><img src="assets/projects/resume.webp" alt="Resume Studio screenshot" width="100%" /></a>
-<h3>📄 Resume Studio</h3>
+<h3><img src="assets/icons/resume.png" width="30" height="30" align="top" alt="" />&nbsp; Resume Studio</h3>
 <p><em>AI resume workspace</em></p>
 <p>Reusable profiles, tailored resume versions and live previews, with ATS scoring, job-description matching, LinkedIn import and PDF/DOCX exports.</p>
 <p><sub><b>Stack:</b> React · Node.js · Supabase · OpenAI · Puppeteer</sub></p>
@@ -61,7 +61,7 @@
 </td>
 <td width="50%" valign="top">
 <a href="https://rajaudios.vercel.app"><img src="assets/projects/music.webp" alt="Rajify screenshot" width="100%" /></a>
-<h3>🎵 Rajify</h3>
+<h3><img src="assets/icons/rajify.png" width="30" height="30" align="top" alt="" />&nbsp; Rajify</h3>
 <p><em>Music discovery · Web, Windows, Android</em></p>
 <p>YouTube-powered playback with playlists, favourites, history, queue controls, Google sign-in and preferences synced across devices.</p>
 <p><sub><b>Stack:</b> React 19 · Electron · Flutter · Supabase</sub></p>
@@ -71,7 +71,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://kavach-seven-lemon.vercel.app"><img src="assets/projects/kavach.webp" alt="Kavach screenshot" width="100%" /></a>
-<h3>🛡️ Kavach</h3>
+<h3><img src="assets/icons/kavach.png" width="30" height="30" align="top" alt="" />&nbsp; Kavach</h3>
 <p><em>Scam message checker</em></p>
 <p>A 2B model fine-tuned on scam SMS and WhatsApp messages from India that matched a 31B model on 1,000 real messages. Works in English, Hindi, Tamil, Hinglish and Tanglish.</p>
 <p><sub><b>Stack:</b> Qwen3.5-2B · LoRA · scikit-learn · Python</sub></p>
@@ -79,7 +79,7 @@
 </td>
 <td width="50%" valign="top">
 <a href="https://aasaan-five.vercel.app"><img src="assets/projects/aasaan.webp" alt="Aasaan screenshot" width="100%" /></a>
-<h3>📚 Aasaan</h3>
+<h3><img src="assets/icons/aasaan.png" width="30" height="30" align="top" alt="" />&nbsp; Aasaan</h3>
 <p><em>Offline board-exam tutor</em></p>
 <p>Step-by-step Class 10–12 maths and science in Tamil, Hindi and English. Runs offline on a laptop, checks calculations with code and answers from your own textbooks.</p>
 <p><sub><b>Stack:</b> Qwen3.5 · llama.cpp · RAG · Python</sub></p>
@@ -89,7 +89,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://pesu-ten.vercel.app"><img src="assets/projects/pesu.webp" alt="Pesu screenshot" width="100%" /></a>
-<h3>🗣️ Pesu</h3>
+<h3><img src="assets/icons/pesu.png" width="30" height="30" align="top" alt="" />&nbsp; Pesu</h3>
 <p><em>Spoken-language tutor</em></p>
 <p>Practise everyday phrases in ten languages. A small speech model listens inside the browser and shows which words it understood.</p>
 <p><sub><b>Stack:</b> Whisper · Transformers.js · Piper TTS</sub></p>
@@ -97,7 +97,7 @@
 </td>
 <td width="50%" valign="top">
 <a href="https://megamcast.vercel.app"><img src="assets/projects/megamcast.webp" alt="MegamCast screenshot" width="100%" /></a>
-<h3>🌧️ MegamCast</h3>
+<h3><img src="assets/icons/megamcast.png" width="30" height="30" align="top" alt="" />&nbsp; MegamCast</h3>
 <p><em>Satellite rain forecast</em></p>
 <p>Hour-by-hour rain for the next 1–10 hours over India and Sri Lanka, predicted from live satellite images by a small neural network.</p>
 <p><sub><b>Stack:</b> PyTorch · U-Net · LightGBM · FastAPI</sub></p>
@@ -107,7 +107,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://web-studio-ashy-delta.vercel.app"><img src="assets/projects/web-studio.webp" alt="Web Studio screenshot" width="100%" /></a>
-<h3>🎨 Web Studio</h3>
+<h3><img src="assets/icons/web-studio.png" width="30" height="30" align="top" alt="" />&nbsp; Web Studio</h3>
 <p><em>Component & style library</em></p>
 <p>74 categories and 11,599 recolourable styles, exported as HTML, Tailwind, React or Vue, plus an MCP server for AI coding agents.</p>
 <p><sub><b>Stack:</b> JavaScript · Node.js · MCP</sub></p>
@@ -115,7 +115,7 @@
 </td>
 <td width="50%" valign="top">
 <a href="https://rajeshportfolio-olive.vercel.app"><img src="assets/projects/portfolio.webp" alt="Developer Portfolio screenshot" width="100%" /></a>
-<h3>🌐 Developer Portfolio</h3>
+<h3><img src="assets/icons/portfolio.png" width="30" height="30" align="top" alt="" />&nbsp; Developer Portfolio</h3>
 <p><em>Everything in one place</em></p>
 <p>My work, experience and stack, with an assistant you can ask about me and a resume you can download.</p>
 <p><sub><b>Stack:</b> Next.js · React · TypeScript · Tailwind CSS</sub></p>

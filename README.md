@@ -100,67 +100,80 @@ A scope-enforced web/API assessment platform with async scanning, crawling, exte
 
 ## Featured projects
 
-### 📄 [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
-
-An AI-assisted resume workspace with reusable profiles, tailored resume versions, live previews, and flexible templates. Includes ATS analysis, job-description matching, AI writing, LinkedIn profile import, and PDF/DOCX/HTML/JSON exports.
-
-**Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer
-
-**Links:** [Live](https://resume-builder-seven-sandy.vercel.app) · [Code](https://github.com/rajeshravi2004/Resume-Builder)
-
-### 🎵 [Rajify — Music Discovery for Web, Windows, and Android](https://github.com/rajeshravi2004/RajAudios)
-
-A music discovery experience across web, Windows, and native Flutter Android apps, with YouTube-powered playback, playlists, favorites, history, queue controls, Google sign-in, and cross-device preference sync.
-
-**Stack:** React 19, Electron, Flutter, Dart, YouTube API, Supabase
-
-**Links:** [Live](https://rajaudios.vercel.app) · [Code](https://github.com/rajeshravi2004/RajAudios)
-
-### 🛡️ [Kavach — Scam Message Checker](https://github.com/rajeshravi2004/kavach)
-
-Paste an SMS or WhatsApp message and find out whether it looks like a scam, and why. Kavach is a 2-billion-parameter model fine-tuned on messages received in India; it matched a 31B model on 1,000 real test messages. It works in English, Hindi, Tamil, Hinglish, and Tanglish, and the website uses a much smaller checker that runs inside the browser and sends messages nowhere.
-
-**Stack:** Python, Qwen3.5-2B, LoRA fine-tuning, scikit-learn, JavaScript
-
-**Links:** [Live](https://kavach-seven-lemon.vercel.app) · [Code](https://github.com/rajeshravi2004/kavach) · [Hugging Face](https://huggingface.co/rajehsravi332/kavach-qwen3.5-2b-lora) · [Kaggle dataset](https://www.kaggle.com/datasets/uiux18/kavach-india-scam-sms)
-
-### 📚 [Aasaan — Board-Exam Tutor](https://github.com/rajeshravi2004/aasaan)
-
-A tutor for Class 10 to 12 students that explains maths and science answers step by step in Tamil, Hindi, and English, for Tamil Nadu and NCERT syllabuses. It runs offline on a laptop with a small open model, checks calculations with code, and answers from the student's own textbook PDFs. The web demo runs an even smaller model inside the browser.
-
-**Stack:** Python, Qwen3.5, llama.cpp, RAG, JavaScript
-
-**Links:** [Live](https://aasaan-five.vercel.app) · [Code](https://github.com/rajeshravi2004/aasaan) · [Hugging Face](https://huggingface.co/spaces/rajehsravi332/aasaan)
-
-### 🗣️ [Pesu — Spoken-Language Tutor](https://pesu-ten.vercel.app)
-
-Say everyday phrases in ten languages — six Indian languages including English, plus German, Japanese, Arabic, and French — with the meaning in your own language. A small speech model listens inside the browser and shows which words it understood, and every phrase has a recorded voice.
-
-**Stack:** JavaScript, Whisper, Transformers.js, Piper TTS, Python
-
-**Links:** [Live](https://pesu-ten.vercel.app) · [Hugging Face](https://huggingface.co/spaces/rajehsravi332/pesu)
-
-### 🌧️ [MegamCast — Satellite Rain Forecast](https://megamcast.vercel.app)
-
-Rain for the next 1 to 10 hours over India and Sri Lanka, hour by hour, predicted from the live satellite picture by a small neural network trained on a laptop GPU. Shows the chance of rain and heavy rain for every 11 km, with a replay of past hours beside the rain that fell.
-
-**Stack:** Python, PyTorch, U-Net, LightGBM, FastAPI, JavaScript
-
-**Links:** [Live](https://megamcast.vercel.app) · [Hugging Face](https://huggingface.co/rajehsravi332/megamcast-rain-unet)
-
-### 🎨 [Web Studio — Component and Style Library](https://web-studio-ashy-delta.vercel.app)
-
-A studio for browsing, recolouring, and copying interface components: 74 categories and 11,599 styles that follow your own colours. Exports HTML, CSS, SCSS, Tailwind, Bootstrap, React, and Vue, and includes an MCP server for AI coding agents.
-
-**Stack:** Vanilla JavaScript, HTML5, CSS3, Node.js, MCP
-
-**Links:** [Live](https://web-studio-ashy-delta.vercel.app)
-
-### 🌐 [Developer Portfolio](https://rajeshportfolio-olive.vercel.app)
-
-A responsive portfolio presenting my product engineering, AI, automation, cloud, and project work.
-
-**Stack:** Next.js, React, TypeScript, Tailwind CSS, Vercel
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://resume-builder-seven-sandy.vercel.app"><img src="assets/projects/resume.webp" alt="Resume Studio screenshot" width="100%" /></a>
+<h3>📄 Resume Studio</h3>
+<p><em>AI resume workspace</em></p>
+<p>Reusable profiles, tailored resume versions and live previews, with ATS scoring, job-description matching, LinkedIn import and PDF/DOCX exports.</p>
+<p><sub><b>Stack:</b> React · Node.js · Supabase · OpenAI · Puppeteer</sub></p>
+<p><a href="https://resume-builder-seven-sandy.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/rajeshravi2004/Resume-Builder"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://rajaudios.vercel.app"><img src="assets/projects/music.webp" alt="Rajify screenshot" width="100%" /></a>
+<h3>🎵 Rajify</h3>
+<p><em>Music discovery · Web, Windows, Android</em></p>
+<p>YouTube-powered playback with playlists, favourites, history, queue controls, Google sign-in and preferences synced across devices.</p>
+<p><sub><b>Stack:</b> React 19 · Electron · Flutter · Supabase</sub></p>
+<p><a href="https://rajaudios.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/rajeshravi2004/RajAudios"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://kavach-seven-lemon.vercel.app"><img src="assets/projects/kavach.webp" alt="Kavach screenshot" width="100%" /></a>
+<h3>🛡️ Kavach</h3>
+<p><em>Scam message checker</em></p>
+<p>A 2B model fine-tuned on scam SMS and WhatsApp messages from India that matched a 31B model on 1,000 real messages. Works in English, Hindi, Tamil, Hinglish and Tanglish.</p>
+<p><sub><b>Stack:</b> Qwen3.5-2B · LoRA · scikit-learn · Python</sub></p>
+<p><a href="https://kavach-seven-lemon.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/rajeshravi2004/kavach"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a> <a href="https://huggingface.co/rajehsravi332/kavach-qwen3.5-2b-lora"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000" alt="Hugging Face" /></a> <a href="https://www.kaggle.com/datasets/uiux18/kavach-india-scam-sms"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://aasaan-five.vercel.app"><img src="assets/projects/aasaan.webp" alt="Aasaan screenshot" width="100%" /></a>
+<h3>📚 Aasaan</h3>
+<p><em>Offline board-exam tutor</em></p>
+<p>Step-by-step Class 10–12 maths and science in Tamil, Hindi and English. Runs offline on a laptop, checks calculations with code and answers from your own textbooks.</p>
+<p><sub><b>Stack:</b> Qwen3.5 · llama.cpp · RAG · Python</sub></p>
+<p><a href="https://aasaan-five.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/rajeshravi2004/aasaan"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a> <a href="https://huggingface.co/spaces/rajehsravi332/aasaan"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000" alt="Hugging Face" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://pesu-ten.vercel.app"><img src="assets/projects/pesu.webp" alt="Pesu screenshot" width="100%" /></a>
+<h3>🗣️ Pesu</h3>
+<p><em>Spoken-language tutor</em></p>
+<p>Practise everyday phrases in ten languages. A small speech model listens inside the browser and shows which words it understood.</p>
+<p><sub><b>Stack:</b> Whisper · Transformers.js · Piper TTS</sub></p>
+<p><a href="https://pesu-ten.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://huggingface.co/spaces/rajehsravi332/pesu"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000" alt="Hugging Face" /></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://megamcast.vercel.app"><img src="assets/projects/megamcast.webp" alt="MegamCast screenshot" width="100%" /></a>
+<h3>🌧️ MegamCast</h3>
+<p><em>Satellite rain forecast</em></p>
+<p>Hour-by-hour rain for the next 1–10 hours over India and Sri Lanka, predicted from live satellite images by a small neural network.</p>
+<p><sub><b>Stack:</b> PyTorch · U-Net · LightGBM · FastAPI</sub></p>
+<p><a href="https://megamcast.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://huggingface.co/rajehsravi332/megamcast-rain-unet"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000" alt="Hugging Face" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://web-studio-ashy-delta.vercel.app"><img src="assets/projects/web-studio.webp" alt="Web Studio screenshot" width="100%" /></a>
+<h3>🎨 Web Studio</h3>
+<p><em>Component & style library</em></p>
+<p>74 categories and 11,599 recolourable styles, exported as HTML, Tailwind, React or Vue, plus an MCP server for AI coding agents.</p>
+<p><sub><b>Stack:</b> JavaScript · Node.js · MCP</sub></p>
+<p><a href="https://web-studio-ashy-delta.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://rajeshportfolio-olive.vercel.app"><img src="assets/projects/portfolio.webp" alt="Developer Portfolio screenshot" width="100%" /></a>
+<h3>🌐 Developer Portfolio</h3>
+<p><em>Everything in one place</em></p>
+<p>My work, experience and stack, with an assistant you can ask about me and a resume you can download.</p>
+<p><sub><b>Stack:</b> Next.js · React · TypeScript · Tailwind CSS</sub></p>
+<p><a href="https://rajeshportfolio-olive.vercel.app"><img src="https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a></p>
+</td>
+</tr>
+</table>
 
 ## Earlier explorations
 

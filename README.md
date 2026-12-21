@@ -27,6 +27,7 @@ I am a full-stack and AI engineer from Tamil Nadu, India, with hands-on experien
 - 💼 Junior Full Stack Developer at **Mittai Healthcare Private Limited**
 - 🏥 Building **CareScribe** across clinical, administrative, analytics, billing, and AI-assisted workflows
 - 🧠 Working with **RAG, Qdrant, Gemini, embeddings, prompt/context engineering, and structured AI responses**
+- 🤖 Fine-tuning and shipping **small open models** (Qwen, Whisper, U-Net) that run on a laptop or inside the browser
 - ☁️ Contributing to **Docker, Cloud Build, Kubernetes, CI/CD, health checks, and rollback-aware releases**
 - 🧪 Building dependable quality gates with **Playwright, Vitest, Pytest, API contracts, and regression suites**
 - 🔐 Interested in secure architecture, API hardening, authorization boundaries, DevSecOps, and OWASP-aligned testing
@@ -57,6 +58,8 @@ I am a full-stack and AI engineer from Tamil Nadu, India, with hands-on experien
 ### AI, RAG, and automation
 
 ![Gemini](https://img.shields.io/badge/Google_Gemini-886FBF?style=flat-square&logo=googlegemini&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-Vector_Retrieval-6C63FF?style=flat-square)
 ![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-0467DF?style=flat-square)
@@ -97,41 +100,61 @@ A scope-enforced web/API assessment platform with async scanning, crawling, exte
 
 ## Featured projects
 
-### 🧠 [RajeshOS — AI Knowledge Workspace](https://github.com/rajeshravi2004/rajesh-chatbot)
-
-A multi-tenant AI workspace for creating document-grounded agents with recoverable file ingestion, hybrid semantic/full-text retrieval, source citations, versioned prompts, and authenticated sessions. Agents can be published as hosted REST APIs and MCP tools.
-
-**Stack:** React 19, TypeScript, Python, FastAPI, Google Gemini AI, Supabase, PostgreSQL, pgvector, MCP
-
 ### 📄 [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
 
-A resume workspace with reusable profiles, tailored resume versions, live previews, flexible templates, ATS analysis, job-description matching, and LinkedIn URL import with editable review. Includes AI-assisted writing, authenticated cloud persistence, and PDF/DOCX/HTML/JSON exports.
+An AI-assisted resume workspace with reusable profiles, tailored resume versions, live previews, and flexible templates. Includes ATS analysis, job-description matching, AI writing, LinkedIn profile import, and PDF/DOCX/HTML/JSON exports.
 
-**Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer, DOCX
+**Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer
 
-### 📈 [Stockscope — Equity Research Dashboard](https://github.com/rajeshravi2004/stockscope)
+**Links:** [Live](https://resume-builder-seven-sandy.vercel.app) · [Code](https://github.com/rajeshravi2004/Resume-Builder)
 
-A standalone stock-research web app for Indian and US equities with adjusted-history charts, forecast intervals, watchlists, scenario comparison, CSV import/export, walk-forward validation, and live quote monitoring through server-sent events.
+### 🎵 [Rajify — Music Discovery for Web, Windows, and Android](https://github.com/rajeshravi2004/RajAudios)
 
-**Stack:** React 19, Node.js, Vite, Server-Sent Events, Playwright, Docker, Vercel
+A music discovery experience across web, Windows, and native Flutter Android apps, with YouTube-powered playback, playlists, favorites, history, queue controls, Google sign-in, and cross-device preference sync.
 
-### 🧪 [Browser Lab — Browser APIs and DevTools Learning App](https://github.com/rajeshravi2004/browser-lab)
+**Stack:** React 19, Electron, Flutter, Dart, YouTube API, Supabase
 
-A complete browser-learning workspace with 57 runnable experiments, editable JavaScript, animated models, DevTools walkthroughs, learning paths, bookmarks, progress tracking, and real teaching endpoints for CORS, streaming, SSE, and WebSockets.
+**Links:** [Live](https://rajaudios.vercel.app) · [Code](https://github.com/rajeshravi2004/RajAudios)
 
-**Stack:** React 19, Vite, Node.js, Web APIs, WebSocket, Service Workers, Playwright, Vercel
+### 🛡️ [Kavach — Scam Message Checker](https://github.com/rajeshravi2004/kavach)
 
-### 🎵 [Rajify — Music Discovery for Web, Desktop, and Android](https://github.com/rajeshravi2004/RajAudios)
+Paste an SMS or WhatsApp message and find out whether it looks like a scam, and why. Kavach is a 2-billion-parameter model fine-tuned on messages received in India; it matched a 31B model on 1,000 real test messages. It works in English, Hindi, Tamil, Hinglish, and Tanglish, and the website uses a much smaller checker that runs inside the browser and sends messages nowhere.
 
-A music discovery experience across React web, Electron Windows, and native Flutter Android builds. It includes YouTube-powered search/playback, playlists, favorites, listening history, queue controls, Google sign-in, cross-device preference sync, owner administration, and native Windows and Android builds.
+**Stack:** Python, Qwen3.5-2B, LoRA fine-tuning, scikit-learn, JavaScript
 
-**Stack:** React 19, Electron, Flutter, Dart, Vite, YouTube API, Supabase, Vercel
+**Links:** [Live](https://kavach-seven-lemon.vercel.app) · [Code](https://github.com/rajeshravi2004/kavach) · [Hugging Face](https://huggingface.co/rajehsravi332/kavach-qwen3.5-2b-lora) · [Kaggle dataset](https://www.kaggle.com/datasets/uiux18/kavach-india-scam-sms)
 
-### 🛒 [Zoro's Shop — AI-Powered E-Commerce](https://github.com/rajeshravi2004/zoroshop)
+### 📚 [Aasaan — Board-Exam Tutor](https://github.com/rajeshravi2004/aasaan)
 
-An e-commerce platform with authentication, product and cart flows, Stripe payments, FAISS vector search, and a voice-enabled Gemini assistant with site-wide knowledge.
+A tutor for Class 10 to 12 students that explains maths and science answers step by step in Tamil, Hindi, and English, for Tamil Nadu and NCERT syllabuses. It runs offline on a laptop with a small open model, checks calculations with code, and answers from the student's own textbook PDFs. The web demo runs an even smaller model inside the browser.
 
-**Stack:** Django 5, Python, Google Gemini AI, FAISS, Stripe, Tailwind CSS
+**Stack:** Python, Qwen3.5, llama.cpp, RAG, JavaScript
+
+**Links:** [Live](https://aasaan-five.vercel.app) · [Code](https://github.com/rajeshravi2004/aasaan) · [Hugging Face](https://huggingface.co/spaces/rajehsravi332/aasaan)
+
+### 🗣️ [Pesu — Spoken-Language Tutor](https://pesu-ten.vercel.app)
+
+Say everyday phrases in ten languages — six Indian languages including English, plus German, Japanese, Arabic, and French — with the meaning in your own language. A small speech model listens inside the browser and shows which words it understood, and every phrase has a recorded voice.
+
+**Stack:** JavaScript, Whisper, Transformers.js, Piper TTS, Python
+
+**Links:** [Live](https://pesu-ten.vercel.app) · [Hugging Face](https://huggingface.co/spaces/rajehsravi332/pesu)
+
+### 🌧️ [MegamCast — Satellite Rain Forecast](https://megamcast.vercel.app)
+
+Rain for the next 1 to 10 hours over India and Sri Lanka, hour by hour, predicted from the live satellite picture by a small neural network trained on a laptop GPU. Shows the chance of rain and heavy rain for every 11 km, with a replay of past hours beside the rain that fell.
+
+**Stack:** Python, PyTorch, U-Net, LightGBM, FastAPI, JavaScript
+
+**Links:** [Live](https://megamcast.vercel.app) · [Hugging Face](https://huggingface.co/rajehsravi332/megamcast-rain-unet)
+
+### 🎨 [Web Studio — Component and Style Library](https://web-studio-ashy-delta.vercel.app)
+
+A studio for browsing, recolouring, and copying interface components: 74 categories and 11,599 styles that follow your own colours. Exports HTML, CSS, SCSS, Tailwind, Bootstrap, React, and Vue, and includes an MCP server for AI coding agents.
+
+**Stack:** Vanilla JavaScript, HTML5, CSS3, Node.js, MCP
+
+**Links:** [Live](https://web-studio-ashy-delta.vercel.app)
 
 ### 🌐 [Developer Portfolio](https://rajeshportfolio-olive.vercel.app)
 

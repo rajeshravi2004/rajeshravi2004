@@ -70,12 +70,12 @@ A scope-enforced web/API assessment platform with async scanning, crawling, exte
 
 <h2><img src="assets/icons/h-projects.svg" width="26" height="26" align="absmiddle" alt="" />&nbsp; Featured projects</h2>
 
-### <img src="assets/logos/resume.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
+### <img src="assets/logos/vectormind.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [VectorMind — Evidence-Grounded AI Agent Platform](https://rajesh-chatbot-2zcd.vercel.app)
 
-A resume workspace with reusable profiles, tailored resume versions, live previews and templates, plus ATS analysis, job-description matching, LinkedIn import and PDF/DOCX/HTML/JSON exports.
+A multi-tenant platform that turns private documents into cited AI agents, tests them against evaluation sets and publishes them as hosted REST APIs and MCP servers, with hybrid semantic and full-text retrieval and resumable indexing.
 
-**Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer  
-**Links:** [Live](https://resume-builder-seven-sandy.vercel.app) · [Code](https://github.com/rajeshravi2004/Resume-Builder)
+**Stack:** Python, FastAPI, React, TypeScript, Gemini, Supabase, pgvector, MCP  
+**Links:** [Live](https://rajesh-chatbot-2zcd.vercel.app)
 
 ### <img src="assets/logos/rajify.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Rajify — Music Discovery for Web, Windows, and Android](https://github.com/rajeshravi2004/RajAudios)
 
@@ -83,6 +83,13 @@ Music discovery across React web, Electron Windows and native Flutter Android, w
 
 **Stack:** React 19, Electron, Flutter, Dart, YouTube API, Supabase  
 **Links:** [Live](https://rajaudios.vercel.app) · [Code](https://github.com/rajeshravi2004/RajAudios)
+
+### <img src="assets/logos/resume.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Resume Studio — AI Resume Workspace](https://github.com/rajeshravi2004/Resume-Builder)
+
+A resume workspace with reusable profiles, tailored resume versions, live previews and templates, plus ATS analysis, job-description matching, LinkedIn import and PDF/DOCX/HTML/JSON exports.
+
+**Stack:** React, Node.js, Express, Supabase, OpenAI API, Puppeteer  
+**Links:** [Live](https://resume-builder-seven-sandy.vercel.app) · [Code](https://github.com/rajeshravi2004/Resume-Builder)
 
 ### <img src="assets/logos/kavach.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Kavach — Scam Message Checker](https://github.com/rajeshravi2004/kavach)
 

@@ -112,12 +112,12 @@ Practise everyday phrases in ten languages, with the meaning in your own languag
 **Stack:** JavaScript, Whisper, Transformers.js, Piper TTS, Python  
 **Links:** [Live](https://pesu-ten.vercel.app) · [Hugging Face](https://huggingface.co/spaces/rajehsravi332/pesu)
 
-### <img src="assets/logos/megamcast.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [MegamCast — Satellite Rain Forecast](https://megamcast.vercel.app)
+### <img src="assets/logos/dream-house.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Dream House — 3D Smart Home in the Browser](https://dream-house-psi-orpin.vercel.app)
 
-Rain for the next 1 to 10 hours over India and Sri Lanka, hour by hour, predicted from the live satellite picture by a small neural network trained on a laptop GPU.
+A five-level house you can walk through in the browser, on a computer or a phone. Lights, fans, water and power work like in a real home, controlled by wall switches, your voice or a simulated ESP32 circuit board.
 
-**Stack:** Python, PyTorch, U-Net, LightGBM, FastAPI, JavaScript  
-**Links:** [Live](https://megamcast.vercel.app) · [Hugging Face](https://huggingface.co/rajehsravi332/megamcast-rain-unet)
+**Stack:** Next.js, React, Babylon.js, Havok Physics, Blender, MicroPython, Vosk  
+**Links:** [Live](https://dream-house-psi-orpin.vercel.app)
 
 ### <img src="assets/logos/web-studio.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Web Studio — Component and Style Library](https://web-studio-ashy-delta.vercel.app)
 
